@@ -404,5 +404,5 @@ model payload names no project, `GET /api/fs/roots` (to map the project root to 
 | Atlas at all | protoAgent **0.182.0** (`min_protoagent_version`) |
 | Setup banner with **Install Node runtime** | 0.165 (`register_setup_step`); older hosts show the message and the `node_path` shortcut |
 | Managed Node runtime | 0.104 |
-| **Ask about this** (`protoagent:chat:compose`) | **0.206.0** — hidden unless the host reports at least that version ([protoAgent#4243](https://github.com/protoLabsAI/protoAgent/pull/4243), not yet released) |
-| **Open in editor** honoured explicitly (`open_in`) | [protoAgent#4241](https://github.com/protoLabsAI/protoAgent/pull/4241), not yet released. Older hosts ignore `open_in` and route every code link to the pane when it's on, else the editor. |
+| **Ask about this** (`protoagent:chat:compose`) | **0.206.0** — hidden unless the host reports at least that version ([protoAgent#4243](https://github.com/protoLabsAI/protoAgent/pull/4243)) |
+| **Open in editor** honoured explicitly (`open_in`) | **0.206.0** ([protoAgent#4241](https://github.com/protoLabsAI/protoAgent/pull/4241)). Older hosts ignore `open_in` and route every code link to the pane when it's on, else the editor. |
